@@ -223,11 +223,11 @@ message RelationshipFilter {
   // If specified, optional_resource_id_prefix cannot be specified.
   string optional_resource_id = 2 [
     (validate.rules).string = {
-      pattern: "^([a-zA-Z0-9/_|\\-=+]{1,})?$"
+      pattern: "^([a-zA-Z0-9/_|\\-=+.~]{1,})?$"
       max_bytes: 1024
     },
     (buf.validate.field).string = {
-      pattern: "^([a-zA-Z0-9/_|\\-=+]{1,})?$"
+      pattern: "^([a-zA-Z0-9/_|\\-=+.~]{1,})?$"
       max_bytes: 1024
     }
   ];
@@ -236,11 +236,11 @@ message RelationshipFilter {
   // If specified, optional_resource_id cannot be specified.
   string optional_resource_id_prefix = 5 [
     (validate.rules).string = {
-      pattern: "^([a-zA-Z0-9/_|\\-=+]{1,})?$"
+      pattern: "^([a-zA-Z0-9/_|\\-=+.~]{1,})?$"
       max_bytes: 1024
     },
     (buf.validate.field).string = {
-      pattern: "^([a-zA-Z0-9/_|\\-=+]{1,})?$"
+      pattern: "^([a-zA-Z0-9/_|\\-=+.~]{1,})?$"
       max_bytes: 1024
     }
   ];
@@ -292,11 +292,11 @@ message SubjectFilter {
 
   string optional_subject_id = 2 [
     (validate.rules).string = {
-      pattern: "^(([a-zA-Z0-9/_|\\-=+]{1,})|\\*)?$"
+      pattern: "^(([a-zA-Z0-9/_|\\-=+.~]{1,})|\\*)?$"
       max_bytes: 1024
     },
     (buf.validate.field).string = {
-      pattern: "^(([a-zA-Z0-9/_|\\-=+]{1,})|\\*)?$"
+      pattern: "^(([a-zA-Z0-9/_|\\-=+.~]{1,})|\\*)?$"
       max_bytes: 1024
     }
   ];
