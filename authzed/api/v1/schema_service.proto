@@ -93,7 +93,10 @@ service SchemaService {
 }
 
 // ReadSchemaRequest returns the schema from the database.
-message ReadSchemaRequest {}
+message ReadSchemaRequest {
+  // If unspecified, defaults to fully_consistent rather than minimize_latency.
+  Consistency consistency = 1;
+}
 
 // ReadSchemaResponse is the resulting data after having read the Object
 // Definitions from a Schema.
