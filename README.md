@@ -21,7 +21,7 @@ See [CONTRIBUTING.md] for instructions on how to contribute.
 [HTTP API usage]: https://authzed.com/docs/spicedb/getting-started/client-libraries#http-clients
 [Authzed Docs]: https://authzed.com/docs
 [versioning and deprecation policy]: https://authzed.com/blog/buf
-[Postman collection]: (https://www.postman.com/authzed/spicedb/collection/m26cqyc)
+[Postman collection]: https://www.postman.com/authzed/spicedb/collection/m26cqyc
 [Buf Registry Authzed API repository]: https://buf.build/authzed/api/docs/main
 [CONTRIBUTING.md]: https://github.com/authzed/api/blob/main/CONTRIBUTING.md
 
